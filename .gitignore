@@ -1,0 +1,42 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+credentials*
+secrets*
+*.p12
+*.pfx
+*.crt.local
+*.secret
+
+# Local encoded or backup secret artifacts
+avatar.b64.txt
+*.b64.txt
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.next/
+out/
+
+# Tooling / IDE (local only)
+.cursor/
+.vscode/
+.idea/
+
+# Logs and caches
+*.log
+.npm/
+.cache/
